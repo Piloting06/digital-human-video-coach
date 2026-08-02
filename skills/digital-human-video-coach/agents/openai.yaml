@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字人视频小白教练"
+  short_description: "自动识别现有条件并手把手带零基础用户完成AI数字人视频"
+  default_prompt: "使用 $digital-human-video-coach 自动检查我现有的工具、配置和素材，再一步一步教我做出第一条数字人视频。"
