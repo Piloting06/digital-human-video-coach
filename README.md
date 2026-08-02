@@ -61,3 +61,7 @@ skills/digital-human-video-coach/
 
 - [ttfake92-lab/skills](https://github.com/ttfake92-lab/skills)
 - [ttfake92-lab/ai-video-agent-prompts](https://github.com/ttfake92-lab/ai-video-agent-prompts)
+
+## 开源许可
+
+本项目采用 [MIT License](LICENSE)。你可以使用、修改和再发布，但需要保留原版权与许可声明。
